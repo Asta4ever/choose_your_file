@@ -1,0 +1,17 @@
+.a #avatar {
+    position: absolute  ;
+    top : 0px;
+    left: 0px;
+    width: 300px;
+    height: 40px;  
+    z-index: 2; 
+    opacity: 0;
+}
+.b {
+    position: absolute  ;
+    top: 0px;
+    left: 0px;
+    width: 300px;
+    height: 40px;
+    z-index: 1 ;
+}
